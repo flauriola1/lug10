@@ -4,8 +4,8 @@ public class ClockTest {
 
 	public static void main(String[] args) {
 		Clock myClock = new Clock();
-		myClock.ora = 5;
-		myClock.minuti = 00;
+		myClock.ora = 33;
+		myClock.minuti = 59;
 		myClock.displayPartOfDay();
 
 	}
